@@ -6,8 +6,8 @@ ApexTech.AI 以AI助力的台灣資工專家群,提供企業資訊工程專案�
 
 ## ApexTender 公部門標案公開資訊
 
-[https://robert-tsai-1111.github.io/apextedner.github.io/](https://robert-tsai-1111.github.io/apextedner.github.io/)
- 
+[https://robert-tsai-1111.github.io/apextender.github.io/](https://robert-tsai-1111.github.io/apextender.github.io/)
+
 ## ApexAI 基礎建設 規劃設計建置服務. 
   
 資料中心中團隊, 協助社群針AI專案協助規劃設計方案與部署運算儲存系統, 包括: 

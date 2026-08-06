@@ -1,4 +1,120 @@
-<div>
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>latest-1-won</title>
+    <!-- 引入字型與樣式設計 -->
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --primary-hover: #1d4ed8;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border-color: #e2e8f0;
+            --radius: 8px;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 24px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 24px;
+            border-radius: var(--radius);
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+        }
+
+        h3, h1, h2 {
+            color: var(--text-main);
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 12px;
+            margin-bottom: 20px;
+        }
+
+        /* 搜尋列樣式 */
+        .search-box {
+            margin-bottom: 20px;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 10px 16px;
+            font-size: 1rem;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius);
+            outline: none;
+            box-sizing: border-box;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+
+        .search-input:focus {
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+
+        /* 表格排版樣式 */
+        .table-responsive {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+
+        th, td {
+            padding: 12px 16px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        th {
+            background-color: #f1f5f9;
+            color: var(--text-main);
+            font-weight: 600;
+        }
+
+        tbody tr {
+            transition: background-color 0.15s;
+        }
+
+        tbody tr:hover {
+            background-color: #f8fafc;
+        }
+
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            transition: color 0.15s;
+        }
+
+        a:hover {
+            color: var(--primary-hover);
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- 增加即時搜尋功能輸入框 -->
+    <div class="search-box">
+        <input type="text" id="searchInput" class="search-input" placeholder="輸入關鍵字搜尋..." onkeyup="filterContent()">
+    </div>
+
+    <div id="contentArea" class="table-responsive">
 <h3>[2026-08-06] 決標公告</h3>
 <table>
 <thead>
@@ -3582,18 +3698,18 @@
 <td>72793698</td>
 </tr>
 <tr>
+<td><a href="http://pcc-api.openfun.app/api/tender?unit_id=3.9.26&amp;job_number=115-05-089">拉曼光譜儀633nm雷射光源壹組</a></td>
+<td><a href="http://pcc-api.openfun.app/api/listbyunit?unit_id=3.9.26">國立成功大學</a></td>
+<td>115-05-089</td>
+<td>景鴻科技股份有限公司（得標）</td>
+<td>54713764</td>
+</tr>
+<tr>
 <td><a href="http://pcc-api.openfun.app/api/tender?unit_id=A.21.100.41&amp;job_number=A1150716">雙聚焦胃鏡</a></td>
 <td><a href="http://pcc-api.openfun.app/api/listbyunit?unit_id=A.21.100.41">衛生福利部新營醫院</a></td>
 <td>A1150716</td>
 <td>元佑實業股份有限公司高雄分公司（得標）</td>
 <td>86377399</td>
-</tr>
-<tr>
-<td><a href="http://pcc-api.openfun.app/api/tender?unit_id=3.76.57.85&amp;job_number=115EKT-19">「正義里正義路2巷周邊環境休憩設施整修等工程」</a></td>
-<td><a href="http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.57.85">基隆市中正區公所</a></td>
-<td>115EKT-19</td>
-<td>安致營造有限公司（得標）</td>
-<td>24876950</td>
 </tr>
 <tr>
 <td><a href="http://pcc-api.openfun.app/api/tender?unit_id=3.79.8.78&amp;job_number=ZS1150106">115學年度校外教學活動車輛租用</a></td>
@@ -3645,11 +3761,32 @@
 <td>70538519<br>83485281</td>
 </tr>
 <tr>
+<td><a href="http://pcc-api.openfun.app/api/tender?unit_id=3.97.33&amp;job_number=115117">R66柴電機車吊運委託勞務採購</a></td>
+<td><a href="http://pcc-api.openfun.app/api/listbyunit?unit_id=3.97.33">高雄市政府文化局</a></td>
+<td>115117</td>
+<td>秦陽機械股份有限公司（得標）<br>陸海股份有限公司 (SEA &amp; LAND INTEGRATED CORP.)</td>
+<td>86981299<br>04927158</td>
+</tr>
+<tr>
+<td><a href="http://pcc-api.openfun.app/api/tender?unit_id=3.97.33&amp;job_number=114212-2">「115年度南區文化館舍服務管理委託勞務採購案」第2次契約變更</a></td>
+<td><a href="http://pcc-api.openfun.app/api/listbyunit?unit_id=3.97.33">高雄市政府文化局</a></td>
+<td>114212-2</td>
+<td>萬寶華企業管理顧問股份有限公司（得標）</td>
+<td>16087755</td>
+</tr>
+<tr>
 <td><a href="http://pcc-api.openfun.app/api/tender?unit_id=3.76.49.63&amp;job_number=115-60">麥寮鄉示範公墓墓基廢棄物清運</a></td>
 <td><a href="http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.49.63">雲林縣麥寮鄉公所</a></td>
 <td>115-60</td>
 <td>聖亿托運行（得標）</td>
 <td>82590519</td>
+</tr>
+<tr>
+<td><a href="http://pcc-api.openfun.app/api/tender?unit_id=3.82.37&amp;job_number=06A1504B010">輕軌列車旅客緊急對講機採購</a></td>
+<td><a href="http://pcc-api.openfun.app/api/listbyunit?unit_id=3.82.37">新北大眾捷運股份有限公司</a></td>
+<td>06A1504B010</td>
+<td>台灣車輛股份有限公司 (Taiwan Rolling Stock Co., Ltd.)（得標）</td>
+<td>80345370</td>
 </tr>
 <tr>
 <td><a href="http://pcc-api.openfun.app/api/tender?unit_id=3.79.5.10&amp;job_number=115205">第79屆畢業紀念冊財物採購案</a></td>
@@ -3785,6 +3922,13 @@
 <td>86834065</td>
 </tr>
 <tr>
+<td><a href="http://pcc-api.openfun.app/api/tender?unit_id=3.9.26&amp;job_number=115-05-088">核心網路交換器壹台</a></td>
+<td><a href="http://pcc-api.openfun.app/api/listbyunit?unit_id=3.9.26">國立成功大學</a></td>
+<td>115-05-088</td>
+<td>新加坡商網達先進科技有限公司台灣分公司（得標）</td>
+<td>70754038</td>
+</tr>
+<tr>
 <td><a href="http://pcc-api.openfun.app/api/tender?unit_id=3.87.5.31&amp;job_number=115A315">115年消防設備缺失改善</a></td>
 <td><a href="http://pcc-api.openfun.app/api/listbyunit?unit_id=3.87.5.31">臺中市立臺中工業高級中等學校</a></td>
 <td>115A315</td>
@@ -3841,6 +3985,13 @@
 <td>89260302<br>36529028</td>
 </tr>
 <tr>
+<td><a href="http://pcc-api.openfun.app/api/tender?unit_id=A.9.6M.1&amp;job_number=115205Y68">氧氣鼻導管單價開口契約</a></td>
+<td><a href="http://pcc-api.openfun.app/api/listbyunit?unit_id=A.9.6M.1">國立陽明交通大學附設醫院</a></td>
+<td>115205Y68</td>
+<td>尚倫醫療儀器有限公司（得標）</td>
+<td>22855254</td>
+</tr>
+<tr>
 <td><a href="http://pcc-api.openfun.app/api/tender?unit_id=A.9.6M.1&amp;job_number=NYCUH1150529-26">TRILOGY 100、202呼吸器二年期半責維護保養</a></td>
 <td><a href="http://pcc-api.openfun.app/api/listbyunit?unit_id=A.9.6M.1">國立陽明交通大學附設醫院</a></td>
 <td>NYCUH1150529-26</td>
@@ -3890,11 +4041,25 @@
 <td>24332486</td>
 </tr>
 <tr>
+<td><a href="http://pcc-api.openfun.app/api/tender?unit_id=3.9.26&amp;job_number=115-05-090">-86度C超低溫冷凍櫃壹台</a></td>
+<td><a href="http://pcc-api.openfun.app/api/listbyunit?unit_id=3.9.26">國立成功大學</a></td>
+<td>115-05-090</td>
+<td>台灣大昌華嘉股份有限公司（得標）</td>
+<td>70824858</td>
+</tr>
+<tr>
 <td><a href="http://pcc-api.openfun.app/api/tender?unit_id=3.76.48.98.46&amp;job_number=1150383004E">115年度學生游泳課程勞務採購案</a></td>
 <td><a href="http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.48.98.46">南投縣草屯鎮敦和國民小學</a></td>
 <td>1150383004E</td>
 <td>泞翔國際有限公司（得標）</td>
 <td>94227114</td>
+</tr>
+<tr>
+<td><a href="http://pcc-api.openfun.app/api/tender?unit_id=3.80.25&amp;job_number=1141016-J1-1">115年度桃園市市管河川環境及土木機電附屬設施開口契約工程(第1次變更設計)</a></td>
+<td><a href="http://pcc-api.openfun.app/api/listbyunit?unit_id=3.80.25">桃園市政府水務局</a></td>
+<td>1141016-J1-1</td>
+<td>瀚晨營造有限公司（得標）</td>
+<td>83692227</td>
 </tr>
 <tr>
 <td><a href="http://pcc-api.openfun.app/api/tender?unit_id=3.79.5.20&amp;job_number=11515">115學年度高三、國九畢業紀念冊財物採購案</a></td>
@@ -3932,11 +4097,25 @@
 <td>70451301</td>
 </tr>
 <tr>
+<td><a href="http://pcc-api.openfun.app/api/tender?unit_id=3.76.47.53&amp;job_number=12031A-1">彰化縣和美鎮L幹線雨水下水道新建工程併辦土石標售(第一次變更設計)</a></td>
+<td><a href="http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.47.53">彰化縣和美鎮公所</a></td>
+<td>12031A-1</td>
+<td>晨鉅營造工程有限公司（得標）</td>
+<td>54527678</td>
+</tr>
+<tr>
 <td><a href="http://pcc-api.openfun.app/api/tender?unit_id=3.82.56&amp;job_number=G115009">新店區水源保育與回饋費採購116年華城里等7里日曆案</a></td>
 <td><a href="http://pcc-api.openfun.app/api/listbyunit?unit_id=3.82.56">新北市新店區公所</a></td>
 <td>G115009</td>
 <td>國振社企業有限公司<br>國榮印刷股份有限公司<br>創義印務設計庇護工場<br>社團法人高雄市寶慶身心障礙福利協會（得標）</td>
 <td>23072552<br>22508852<br>26407996<br>26071140</td>
+</tr>
+<tr>
+<td><a href="http://pcc-api.openfun.app/api/tender?unit_id=3.76.53.97.93&amp;job_number=Lbps1150728">115年林邊國小偏遠地區學校設施設備採購案</a></td>
+<td><a href="http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.53.97.93">屏東縣林邊鄉林邊國民小學</a></td>
+<td>Lbps1150728</td>
+<td>釩宇企業社（得標）</td>
+<td>88765803</td>
 </tr>
 <tr>
 <td><a href="http://pcc-api.openfun.app/api/tender?unit_id=3.82.28.1&amp;job_number=1150722A">第八屆危老+都更博覽會</a></td>
@@ -4114,6 +4293,13 @@
 <td>80471018</td>
 </tr>
 <tr>
+<td><a href="http://pcc-api.openfun.app/api/tender?unit_id=3.87.8.42&amp;job_number=11503">圳堵國小115學年度學生學用品採購</a></td>
+<td><a href="http://pcc-api.openfun.app/api/listbyunit?unit_id=3.87.8.42">臺中市神岡區圳堵國民小學</a></td>
+<td>11503</td>
+<td>富昇教具用品社（得標）</td>
+<td>08319182</td>
+</tr>
+<tr>
 <td><a href="http://pcc-api.openfun.app/api/tender?unit_id=3.87.8.82&amp;job_number=DY11501">臺中市大甲區東陽國小老舊廁所整修工程</a></td>
 <td><a href="http://pcc-api.openfun.app/api/listbyunit?unit_id=3.87.8.82">臺中市大甲區東陽國民小學</a></td>
 <td>DY11501</td>
@@ -4169,6 +4355,39 @@
 <td>東文心教材用品社（得標）</td>
 <td>77224979</td>
 </tr>
+<tr>
+<td><a href="http://pcc-api.openfun.app/api/tender?unit_id=3.76.57.85&amp;job_number=115EKT-19">「正義里正義路2巷周邊環境休憩設施整修等工程」</a></td>
+<td><a href="http://pcc-api.openfun.app/api/listbyunit?unit_id=3.76.57.85">基隆市中正區公所</a></td>
+<td>115EKT-19</td>
+<td>安致營造有限公司（得標）</td>
+<td>24876950</td>
+</tr>
 </tbody>
 </table>
+    </div>
 </div>
+
+<!-- 即時搜尋的 JavaScript 邏輯 (同時支援表格列與一般文字區塊篩選) -->
+<script>
+function filterContent() {
+    let input = document.getElementById("searchInput");
+    let filter = input.value.toLowerCase();
+    
+    // 支援表格內的 tr 篩選
+    let table = document.querySelector("#contentArea table");
+    if (table) {
+        let tr = table.getElementsByTagName("tr");
+        for (let i = 1; i < tr.length; i++) {
+            let tdText = tr[i].textContent || tr[i].innerText;
+            if (tdText.toLowerCase().indexOf(filter) > -1) {
+                tr[i].style.display = "";
+            } else {
+                tr[i].style.display = "none";
+            }
+        }
+    }
+}
+</script>
+
+</body>
+</html>
